@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedTrace Egypt — medical waste traceability</title>
+<meta name="description" content="One shared record for hospitals, transporters, treatment plants and the regulator. Every load of medical waste labelled, weighed three times and signed for at every handover.">
+<meta property="og:title" content="MedTrace Egypt">
+<meta property="og:description" content="Every bag of medical waste, traced from the ward to the certificate.">
+<meta property="og:image" content="assets/map.webp">
+<meta name="theme-color" content="#101C2B">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Readex Pro",system-ui,sans-serif;color:#101C2B;background:#F5F3ED}
+a{color:#0B6F63}a:hover{color:#075048}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:14px;font-weight:600;text-decoration:none}
+.shot{width:100%;display:block;border-radius:14px;border:1px solid #D9D4C7}
+@media (max-width:760px){.hide-s{display:none!important}}
+.lift{transition:transform .25s,box-shadow .25s}.lift:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(16,28,43,.14)}
+.tl,.tr{transition:transform .5s;box-shadow:0 30px 60px rgba(16,28,43,.22)}.tl{transform:rotateY(14deg) rotateX(3deg)}.tr{transform:rotateY(-14deg) rotateX(3deg)}.tl:hover,.tr:hover{transform:none}
+.lay{transform:rotateX(24deg);transform-origin:50% 0;box-shadow:0 40px 80px rgba(16,28,43,.3)}
+.p3{transform-style:preserve-3d}
+.box{position:absolute;width:var(--w);height:var(--d)}.box>i{position:absolute;display:block}
+.box>.t{inset:0;background:var(--a);transform:translateZ(var(--h))}
+.box>.f{left:0;bottom:0;width:var(--w);height:var(--h);background:var(--b);transform-origin:bottom;transform:rotateX(-90deg)}
+.box>.l{left:0;top:0;width:var(--h);height:var(--d);background:var(--c);transform-origin:left;transform:rotateY(-90deg)}
+@keyframes run{0%,8%{transform:translate3d(125px,150px,0)}45%,55%{transform:translate3d(125px,300px,0)}92%,100%{transform:translate3d(232px,300px,0)}}
+@keyframes ping{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.6);opacity:0}}
+@keyframes bob{0%,100%{transform:translateZ(165px)}50%{transform:translateZ(188px)}}
+@media (max-width:560px){.stage{transform:scale(.7)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div style="width: 100%; overflow-x: hidden">
+
+<header style="background: #101C2B; color: #F5F3ED" id="hero">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px">
+<div style="display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 700">
+<svg aria-hidden="true" viewBox="0 0 40 40" width="40" height="40"><rect width="40" height="40" rx="12" fill="#12B5A2"></rect><path d="M9 21h6l3-8 5 15 3-9 2 2h4" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span>MedTrace <span style="font-weight: 300; color: #B7C3CF">Egypt</span></span>
+</div>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px; font-size: 15px">
+<a href="#how" style="color: #D5DDE5; text-decoration: none">How it works</a>
+<a href="#product" style="color: #D5DDE5; text-decoration: none">Product</a>
+<a href="#who" style="color: #D5DDE5; text-decoration: none">Who it is for</a>
+<a class="btn" href="#contact" style="background: #F3B64B; color: #101C2B; min-height: 44px; padding: 0 18px">Request a demo</a>
+</nav>
+</div>
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 64px; padding-bottom: 88px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #5FE0D0">Medical waste traceability</span>
+<h1 style="margin: 0; font-size: clamp(38px, 5vw, 64px); line-height: 1.05; font-weight: 700">Every bag of medical waste, traced from the ward to the certificate.</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #C3CEDA; max-width: 34em">One shared record for hospitals, transporters, treatment plants and the regulator. Each load is labelled, weighed three times and signed for at every handover.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="#contact" style="background: #16B8A6; color: #06231F">Request a demo</a>
+<a class="btn" href="#how" style="background: transparent; color: #F5F3ED; border: 1.5px solid #5B7189">See how it works</a>
+</div>
+<p style="margin: 0; font-size: 13px; color: #A9B6C4">Working prototype in Arabic and English, shown on simulated data.</p>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 4px">
+<div class="stage" role="img" aria-label="3D illustration: a truck carries a load from a hospital to a treatment plant and is weighed at three points" style="width: 100%; max-width: 520px; height: 430px; display: grid; place-items: center; perspective: 1600px">
+<div class="p3" style="width: 420px; height: 420px; transition: transform 0.2s ease-out; transform: scale(0.8)" id="tilt">
+<div class="p3" style="position: relative; width: 420px; height: 420px; transform: rotateX(58deg) rotateZ(-45deg); background-color: #17283B; background-image: linear-gradient(#24384D 1px, transparent 1px), linear-gradient(90deg, #24384D 1px, transparent 1px); background-size: 42px 42px; border: 1px solid #3A5068; border-radius: 28px; box-shadow: 0 60px 80px rgba(0,0,0,0.5)">
+<div style="position: absolute; left: 138px; top: 140px; height: 177px; border-left: 4px dashed #F3B64B"></div>
+<div style="position: absolute; left: 138px; top: 313px; width: 132px; border-top: 4px dashed #F3B64B"></div>
+<div style="position: absolute; left: 118px; top: 150px; width: 38px; height: 38px; border: 3px solid #F3B64B; border-radius: 50%; animation: ping 2.4s infinite"></div>
+<div style="position: absolute; left: 118px; top: 294px; width: 38px; height: 38px; border: 3px solid #F3B64B; border-radius: 50%; animation: ping 2.4s 0.8s infinite"></div>
+<div style="position: absolute; left: 226px; top: 294px; width: 38px; height: 38px; border: 3px solid #F3B64B; border-radius: 50%; animation: ping 2.4s 1.6s infinite"></div>
+<span style="position: absolute; left: 40px; top: 150px; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #9FB2C6">HOSPITAL</span>
+<span style="position: absolute; left: 258px; top: 376px; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #9FB2C6">TREATMENT PLANT</span>
+<div class="box p3" style="left: 40px; top: 40px; --w: 100px; --d: 100px; --h: 110px; --a: #F5F3ED; --b: #D2CCBC; --c: #B5AE9C"><i class="t"></i><i class="f"></i><i class="l"></i><div style="position: absolute; left: 40px; top: 22px; width: 20px; height: 56px; background: #16B8A6; transform: translateZ(111px)"></div><div style="position: absolute; left: 22px; top: 40px; width: 56px; height: 20px; background: #16B8A6; transform: translateZ(111px)"></div></div>
+<div class="box p3" style="left: 285px; top: 45px; --w: 80px; --d: 70px; --h: 55px; --a: #548FE8; --b: #3F74C8; --c: #2F5CA6"><i class="t"></i><i class="f"></i><i class="l"></i></div>
+<div class="box p3" style="left: 50px; top: 180px; --w: 18px; --d: 18px; --h: 22px; --a: #FFD27A; --b: #F3B64B; --c: #C98F2A"><i class="t"></i><i class="f"></i><i class="l"></i></div>
+<div class="box p3" style="left: 78px; top: 180px; --w: 18px; --d: 18px; --h: 22px; --a: #FFD27A; --b: #F3B64B; --c: #C98F2A"><i class="t"></i><i class="f"></i><i class="l"></i></div>
+<div class="box p3" style="left: 270px; top: 255px; --w: 110px; --d: 110px; --h: 70px; --a: #A78BFA; --b: #8468E0; --c: #6B50C4"><i class="t"></i><i class="f"></i><i class="l"></i></div>
+<div class="box p3" style="left: 345px; top: 268px; --w: 22px; --d: 22px; --h: 140px; --a: #F5F3ED; --b: #C9C3B4; --c: #AFA897"><i class="t"></i><i class="f"></i><i class="l"></i></div>
+<div class="box p3" style="left: 0; top: 0; --w: 30px; --d: 30px; --h: 24px; --a: #5FE0D0; --b: #16B8A6; --c: #0E8F81; animation: run 7s ease-in-out infinite"><i class="t"></i><i class="f"></i><i class="l"></i></div>
+<div style="position: absolute; left: 282px; top: 290px; width: 60px; height: 42px; border-radius: 8px; background: #16B8A6; display: grid; place-items: center; animation: bob 3s ease-in-out infinite; box-shadow: 0 0 30px rgba(22,184,166,0.6)"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#06231F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></div>
+</div>
+</div>
+</div>
+<p style="margin: 0; font-size: 13px; color: #A9B6C4; text-align: center">Illustration. Move your pointer to turn it.</p>
+</div>
+</div>
+</header>
+
+<section style="background: #FFFFFF; border-bottom: 1px solid #E2DED3">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px; padding-top: 36px; padding-bottom: 36px">
+<div><div style="font-size: 40px; font-weight: 300; line-height: 1">9</div><div style="font-size: 14px; color: #4A5B6D; margin-top: 6px">recorded stages for every load</div></div>
+<div><div style="font-size: 40px; font-weight: 300; line-height: 1">3</div><div style="font-size: 14px; color: #4A5B6D; margin-top: 6px">weighings: ward, truck and plant</div></div>
+<div><div style="font-size: 40px; font-weight: 300; line-height: 1">2</div><div style="font-size: 14px; color: #4A5B6D; margin-top: 6px">signatures at each handover</div></div>
+<div><div style="font-size: 40px; font-weight: 300; line-height: 1">3%</div><div style="font-size: 14px; color: #4A5B6D; margin-top: 6px">weight gap that opens a case by itself</div></div>
+</div>
+</section>
+
+<section style="overflow: hidden">
+<div class="wrap" style="padding-top: 80px; text-align: center">
+<h2 style="margin: 0 auto 12px; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12; max-width: 18em">The whole country on one map.</h2>
+<p style="margin: 0 auto 40px; font-size: 17px; line-height: 1.65; color: #3C4C5E; max-width: 40em">Hospitals, trucks and treatment plants in one live view, in Arabic or English.</p>
+<div style="perspective: 1400px; margin-bottom: -7%"><img loading="lazy" class="shot lay" src="assets/map.webp" alt="The MedTrace national map showing hospitals, trucks and treatment plants across Egypt"></div>
+</div>
+</section>
+
+<section id="how" class="wrap" style="padding-top: 88px; padding-bottom: 72px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6F63">How it works</span>
+<h2 style="margin: 10px 0 12px; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12; max-width: 20em">The paper trail breaks at the handover. MedTrace closes it.</h2>
+<p style="margin: 0 0 36px; font-size: 17px; line-height: 1.65; color: #3C4C5E; max-width: 44em">Egypt's Waste Management Law 202/2020 makes a hospital responsible for its waste until final disposal. MedTrace gives the hospital, the carrier and the plant the same record, so anyone can show where a load went.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<div class="lift" style="background: #FFFFFF; border: 1px solid #E2DED3; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="width: 48px; height: 48px; border-radius: 14px; background: #E3F6F1; color: #0B6F63; display: grid; place-items: center"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><path d="M14 14h3v3h-3zM20 14v7M14 20h3"></path></svg></div>
+<h3 style="margin: 0; font-size: 21px">1. Label and weigh at the ward</h3>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.65; color: #3C4C5E">Each bag gets a QR label and a first weight where it is produced. That reading is the reference for everything after.</p>
+</div>
+<div class="lift" style="background: #FFFFFF; border: 1px solid #E2DED3; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="width: 48px; height: 48px; border-radius: 14px; background: #E4EDFB; color: #2C5DAE; display: grid; place-items: center"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path><path d="M14 3v5h5M8 16c1.5-2 2.5 1 4-1s2 1 4 0"></path></svg></div>
+<h3 style="margin: 0; font-size: 21px">2. Sign every handover</h3>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.65; color: #3C4C5E">The hospital officer and the driver both sign, and the truck weighs the load again. A missing signature shows as a break in the chain.</p>
+</div>
+<div class="lift" style="background: #FFFFFF; border: 1px solid #E2DED3; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="width: 48px; height: 48px; border-radius: 14px; background: #EEE9FE; color: #5B3FC4; display: grid; place-items: center"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"></circle><path d="M9 14.5 7.5 22l4.5-2.5L16.5 22 15 14.5M9.5 9l1.8 1.8L14.5 7.5"></path></svg></div>
+<h3 style="margin: 0; font-size: 21px">3. Close with a certificate</h3>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.65; color: #3C4C5E">The plant weighs at the gate. If more than 3% is missing, treatment is held and a case opens. Otherwise the hospital gets its certificate.</p>
+</div>
+</div>
+</section>
+
+<section id="product" style="background: #FFFFFF; border-top: 1px solid #E2DED3; border-bottom: 1px solid #E2DED3">
+<div class="wrap" style="padding-top: 88px; padding-bottom: 88px; display: flex; flex-direction: column; gap: 64px">
+<div>
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6F63">The product</span>
+<h2 style="margin: 10px 0 0; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12">Five workspaces on one shared record.</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 44px">
+<div style="flex: 1 1 340px; min-width: 0"><span style="display: inline-block; font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 99px; background: #101C2B; color: #F3B64B">Trace</span><h3 style="margin: 14px 0 10px; font-size: 28px; line-height: 1.2">Follow one load through nine numbered stages.</h3><p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3C4C5E">Each stage shows who handled it, where, when and what it weighed, with the records behind it. The same view tracks a medical device from purchase to end of life.</p></div>
+<div style="flex: 1.4 1 460px; min-width: 0; perspective: 1400px"><img loading="lazy" class="shot tr" src="assets/trace.webp" alt="The Trace screen showing a waste bag's nine custody stages and three weighings"></div>
+</div>
+<div style="display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 44px">
+<div style="flex: 1.4 1 460px; min-width: 0; perspective: 1400px"><img loading="lazy" class="shot tl" src="assets/govern.webp" alt="The Govern screen showing a case with its rule, evidence list and decision panel"></div>
+<div style="flex: 1 1 340px; min-width: 0"><span style="display: inline-block; font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 99px; background: #101C2B; color: #F3B64B">Govern</span><h3 style="margin: 14px 0 10px; font-size: 28px; line-height: 1.2">Cases open by rule and close with a written reason.</h3><p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3C4C5E">A weight gap, a missing signature or waste stored past 48 hours opens a case automatically. The investigator sees the evidence, decides, and the reason becomes part of the record.</p></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 44px">
+<div style="flex: 1 1 340px; min-width: 0"><span style="display: inline-block; font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 99px; background: #101C2B; color: #F3B64B">Operate</span><h3 style="margin: 14px 0 10px; font-size: 28px; line-height: 1.2">See the fleet, and test what happens if a plant closes.</h3><p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3C4C5E">Every truck with its load and destination. Close a treatment plant in a test and each affected truck gets a proposed new destination, with the extra distance and emissions.</p></div>
+<div style="flex: 1.4 1 460px; min-width: 0; perspective: 1400px"><img loading="lazy" class="shot tr" src="assets/operate.webp" alt="The Operate screen showing trucks rerouted on the map after a plant closure test"></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+<div style="background: #F5F3ED; border-radius: 20px; padding: 28px"><h3 style="margin: 0 0 8px; font-size: 21px">Explore</h3><p style="margin: 0; font-size: 15.5px; line-height: 1.65; color: #3C4C5E">A live national map of hospitals, trucks and facilities. Open any hospital to see its floor plan, bin levels and waste store.</p></div>
+<div style="background: #F5F3ED; border-radius: 20px; padding: 28px"><h3 style="margin: 0 0 8px; font-size: 21px">Understand</h3><p style="margin: 0; font-size: 15.5px; line-height: 1.65; color: #3C4C5E">Where the waste ends up, by class and treatment route, and what would change if it were treated differently.</p></div>
+</div>
+</div>
+</section>
+
+<section id="who" class="wrap" style="padding-top: 88px; padding-bottom: 72px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6F63">Who it is for</span>
+<h2 style="margin: 10px 0 36px; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12; max-width: 18em">Four parties touch every load. Each gets a reason to use it.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
+<div class="lift" style="background: #E3F6F1; border-radius: 20px; padding: 26px"><h3 style="margin: 0 0 8px; font-size: 20px">Hospitals</h3><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #24403C">An audit-ready history for every load, alerts before the 48-hour storage limit, and a certificate when treatment is done.</p></div>
+<div class="lift" style="background: #E2F3FA; border-radius: 20px; padding: 26px"><h3 style="margin: 0 0 8px; font-size: 20px">Transporters</h3><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #1F3E4C">Truck-side weighing and signatures that show the job was done properly, and fewer disputes over weight and timing.</p></div>
+<div class="lift" style="background: #EEE9FE; border-radius: 20px; padding: 26px"><h3 style="margin: 0 0 8px; font-size: 20px">Treatment plants</h3><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #33285E">Incoming loads with arrival times, intake against licensed capacity, and certificates generated from the gate weighing.</p></div>
+<div class="lift" style="background: #FCF0D6; border-radius: 20px; padding: 26px"><h3 style="margin: 0 0 8px; font-size: 20px">Ministry and regulator</h3><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #4E3A0C">A national picture, cases opened by rule with their evidence, and measured tonnage by class and governorate.</p></div>
+</div>
+</section>
+
+<section class="wrap" style="padding-bottom: 88px">
+<div style="background: #FFFFFF; border: 1px solid #E2DED3; border-radius: 24px; padding: 36px; display: flex; flex-wrap: wrap; gap: 36px; align-items: center">
+<div style="flex: 1 1 360px; min-width: 0"><h2 style="margin: 0 0 12px; font-size: 28px; line-height: 1.2">Where we are today</h2><p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3C4C5E">MedTrace is a working prototype, not yet deployed in a hospital. It runs on a simulated dataset of 68 hospitals, 17 trucks and 15 facilities across Egypt's 27 governorates. We are looking for five pilot hospitals, one transporter and one treatment plant.</p></div>
+<div style="flex: 1 1 360px; min-width: 0"><img loading="lazy" class="shot" src="assets/flow.webp" alt="The waste flow analysis screen showing waste classes flowing to treatment routes and outcomes"></div>
+</div>
+</section>
+
+<section id="contact" style="background: #101C2B; color: #F5F3ED">
+<div class="wrap" style="padding-top: 80px; padding-bottom: 80px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0 0 14px; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12">See it running on your own route.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #C3CEDA; max-width: 30em">Tell us which hospital, carrier and plant you work with and we will walk you through a load from ward to certificate.</p>
+<p style="margin: 22px 0 0; font-size: 15px; color: #C3CEDA">Or write to <a id="mail-link" href="#contact" style="color: #5FE0D0">[YOUR EMAIL]</a></p>
+</div>
+<form style="flex: 1 1 380px; min-width: 0; background: #17283B; border: 1px solid #34485C; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px" id="demo-form">
+<label for="f-name" style="font-size: 14px; color: #C3CEDA">Your name</label>
+<input id="f-name" type="text" required style="min-height: 48px; border-radius: 12px; border: 1px solid #4A6078; background: #101C2B; color: #F5F3ED; padding: 0 14px; font: inherit">
+<label for="f-org" style="font-size: 14px; color: #C3CEDA">Hospital or organisation</label>
+<input id="f-org" type="text" required style="min-height: 48px; border-radius: 12px; border: 1px solid #4A6078; background: #101C2B; color: #F5F3ED; padding: 0 14px; font: inherit">
+<label for="f-mail" style="font-size: 14px; color: #C3CEDA">Email or phone</label>
+<input id="f-mail" type="text" required style="min-height: 48px; border-radius: 12px; border: 1px solid #4A6078; background: #101C2B; color: #F5F3ED; padding: 0 14px; font: inherit">
+<button type="submit" style="min-height: 50px; border: 0; border-radius: 14px; background: #F3B64B; color: #101C2B; font: inherit; font-weight: 700; cursor: pointer">Request a demo</button>
+<p role="status" id="form-note" hidden style="margin: 0; font-size: 14px; color: #5FE0D0"></p>
+</form>
+</div>
+<div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 22px; padding-bottom: 28px; border-top: 1px solid #2B3F54; font-size: 13px; color: #A9B6C4">
+<span>MedTrace Egypt · November 2026</span>
+<span>Prototype shown on simulated data</span>
+</div>
+</section>
+
+</div>
+<script>
+// Set this to the address that should receive demo requests.
+var CONTACT_EMAIL = "";
+(function () {
+  var hero = document.getElementById("hero"), tilt = document.getElementById("tilt"), raf = 0;
+  if (hero && tilt) hero.addEventListener("mousemove", function (e) {
+    var x = e.clientX / window.innerWidth - 0.5, y = e.clientY / window.innerHeight - 0.5;
+    if (raf) return;
+    raf = requestAnimationFrame(function () {
+      raf = 0;
+      tilt.style.transform = "rotateX(" + (-y * 12).toFixed(1) + "deg) rotateY(" + (x * 16).toFixed(1) + "deg) scale(0.8)";
+    });
+  });
+  var link = document.getElementById("mail-link");
+  if (CONTACT_EMAIL && link) { link.href = "mailto:" + CONTACT_EMAIL; link.textContent = CONTACT_EMAIL; }
+  else if (link && link.parentNode) link.parentNode.hidden = true;
+  var form = document.getElementById("demo-form"), note = document.getElementById("form-note");
+  if (form) form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    note.hidden = false;
+    if (!CONTACT_EMAIL) { note.textContent = "Demo requests are not open yet. Please check back soon."; return; }
+    var v = function (id) { return document.getElementById(id).value; };
+    var body = "Name: " + v("f-name") + "\nOrganisation: " + v("f-org") + "\nContact: " + v("f-mail");
+    window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("MedTrace demo request") + "&body=" + encodeURIComponent(body);
+    note.textContent = "Your email app should open with the request ready to send.";
+  });
+})();
+</script>
+</body>
+</html>
